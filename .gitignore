@@ -1,0 +1,22 @@
+# The following code was generated with assistance from Claude.ai
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data (don't commit raw datasets)
+data/
+*.csv
+*.xlsx
+*.json
+
+# OS
+.DS_Store
+Thumbs.db
